@@ -60,7 +60,7 @@ Test scans from the same scanner:
 | 290 | 0.696 | 0.867 | **0.944** | 0.943 |
 
 - **One scan is a gamble.** On average both networks were ahead, but it depended on which scan was labelled. For two of the three choices they beat the statistical model clearly (about 0.86 against 0.76 to 0.79). For the third they lost (0.75 and 0.76 against 0.77).
-- **From three scans on, both networks won for every choice.**
+- **From three scans on, both networks won for every choice.** On the changed scanners below, this holds for the varied U-Net but not always for the normal one.
 - **After 30 scans, more labels changed little.** Going from 30 to 290 scans added less than 0.01.
 - **The statistical model stops improving early**, because more scans can only improve its atlas. It was weakest on fluid spaces and deep grey matter (0.83 and 0.84 with 290 scans) and best on white matter (0.94).
 
