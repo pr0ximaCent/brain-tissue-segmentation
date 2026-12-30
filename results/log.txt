@@ -1,0 +1,144 @@
+seed 0, 1 labelled scans, 354 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.630  0.630           0.630         0.630
+em                   0.763  0.722           0.774         0.763
+unet                 0.786  0.809           0.832         0.865
+unet_scanner         0.865  0.855           0.855         0.866
+
+seed 0, 3 labelled scans, 340 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.658  0.658           0.658         0.658
+em                   0.822  0.790           0.833         0.820
+unet                 0.826  0.839           0.882         0.902
+unet_scanner         0.896  0.885           0.892         0.898
+
+seed 0, 10 labelled scans, 330 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.685  0.685           0.685         0.685
+em                   0.857  0.830           0.866         0.856
+unet                 0.875  0.878           0.906         0.931
+unet_scanner         0.927  0.913           0.922         0.928
+
+seed 0, 30 labelled scans, 333 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.695  0.695           0.695         0.695
+em                   0.864  0.840           0.872         0.863
+unet                 0.894  0.878           0.912         0.938
+unet_scanner         0.937  0.922           0.933         0.939
+
+seed 0, 100 labelled scans, 323 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.696  0.696           0.696         0.696
+em                   0.866  0.840           0.874         0.866
+unet                 0.905  0.893           0.902         0.943
+unet_scanner         0.940  0.924           0.936         0.942
+
+seed 0, 290 labelled scans, 333 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.696  0.696           0.696         0.696
+em                   0.867  0.843           0.875         0.867
+unet                 0.904  0.896           0.903         0.944
+unet_scanner         0.941  0.925           0.938         0.944
+
+seed 1, 1 labelled scans, 318 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.646  0.646           0.646         0.646
+em                   0.791  0.756           0.801         0.790
+unet                 0.769  0.794           0.810         0.854
+unet_scanner         0.856  0.848           0.844         0.859
+
+seed 1, 3 labelled scans, 319 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.672  0.672           0.672         0.672
+em                   0.832  0.802           0.842         0.832
+unet                 0.851  0.867           0.851         0.909
+unet_scanner         0.895  0.883           0.887         0.896
+
+seed 1, 10 labelled scans, 326 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.687  0.687           0.687         0.687
+em                   0.857  0.828           0.866         0.855
+unet                 0.874  0.895           0.893         0.933
+unet_scanner         0.929  0.916           0.925         0.932
+
+seed 1, 30 labelled scans, 334 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.690  0.690           0.690         0.690
+em                   0.861  0.833           0.871         0.860
+unet                 0.865  0.849           0.850         0.937
+unet_scanner         0.936  0.921           0.932         0.938
+
+seed 1, 100 labelled scans, 321 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.695  0.695           0.695         0.695
+em                   0.867  0.842           0.875         0.866
+unet                 0.902  0.894           0.893         0.943
+unet_scanner         0.940  0.924           0.936         0.942
+
+seed 1, 290 labelled scans, 337 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.696  0.696           0.696         0.696
+em                   0.867  0.843           0.875         0.867
+unet                 0.905  0.897           0.875         0.944
+unet_scanner         0.941  0.925           0.937         0.943
+
+seed 2, 1 labelled scans, 316 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.610  0.610           0.610         0.610
+em                   0.773  0.736           0.779         0.771
+unet                 0.687  0.674           0.704         0.748
+unet_scanner         0.757  0.750           0.732         0.759
+
+seed 2, 3 labelled scans, 336 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.645  0.645           0.645         0.645
+em                   0.830  0.795           0.846         0.832
+unet                 0.867  0.879           0.904         0.921
+unet_scanner         0.910  0.898           0.902         0.909
+
+seed 2, 10 labelled scans, 333 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.688  0.688           0.688         0.688
+em                   0.859  0.833           0.872         0.860
+unet                 0.885  0.871           0.906         0.931
+unet_scanner         0.928  0.913           0.922         0.928
+
+seed 2, 30 labelled scans, 348 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.694  0.694           0.694         0.694
+em                   0.865  0.840           0.874         0.865
+unet                 0.896  0.835           0.894         0.937
+unet_scanner         0.937  0.922           0.933         0.938
+
+seed 2, 100 labelled scans, 317 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.696  0.696           0.696         0.696
+em                   0.867  0.843           0.876         0.867
+unet                 0.908  0.877           0.889         0.943
+unet_scanner         0.941  0.925           0.936         0.943
+
+seed 2, 290 labelled scans, 334 s
+scanner       coil shading  noise  other contrast  same scanner
+method                                                         
+atlas                0.696  0.696           0.696         0.696
+em                   0.867  0.843           0.875         0.867
+unet                 0.905  0.892           0.903         0.945
+unet_scanner         0.942  0.926           0.937         0.943
+

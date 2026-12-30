@@ -1,0 +1,50 @@
+method                atlas     em   unet  unet_scanner
+scanner        scans                                   
+same scanner   1      0.629  0.775  0.822         0.828
+               3      0.658  0.828  0.911         0.901
+               10     0.686  0.857  0.931         0.929
+               30     0.693  0.863  0.937         0.938
+               100    0.696  0.866  0.943         0.942
+               290    0.696  0.867  0.944         0.943
+other contrast 1      0.629  0.785  0.782         0.810
+               3      0.658  0.841  0.879         0.894
+               10     0.686  0.868  0.902         0.923
+               30     0.693  0.872  0.885         0.932
+               100    0.696  0.875  0.895         0.936
+               290    0.696  0.875  0.894         0.937
+coil shading   1      0.629  0.775  0.747         0.826
+               3      0.658  0.828  0.848         0.900
+               10     0.686  0.858  0.878         0.928
+               30     0.693  0.863  0.885         0.937
+               100    0.696  0.866  0.905         0.941
+               290    0.696  0.867  0.905         0.941
+noise          1      0.629  0.738  0.759         0.817
+               3      0.658  0.796  0.861         0.889
+               10     0.686  0.830  0.882         0.914
+               30     0.693  0.838  0.854         0.921
+               100    0.696  0.842  0.888         0.924
+               290    0.696  0.843  0.895         0.925
+same scanner      1 scans  varied U-Net minus statistical +0.054 (+0.044 to +0.063), better in 2 of 3 choices
+same scanner      3 scans  varied U-Net minus statistical +0.073 (+0.068 to +0.078), better in 3 of 3 choices
+same scanner     10 scans  varied U-Net minus statistical +0.072 (+0.067 to +0.078), better in 3 of 3 choices
+same scanner     30 scans  varied U-Net minus statistical +0.075 (+0.070 to +0.081), better in 3 of 3 choices
+same scanner    100 scans  varied U-Net minus statistical +0.076 (+0.070 to +0.082), better in 3 of 3 choices
+same scanner    290 scans  varied U-Net minus statistical +0.076 (+0.070 to +0.082), better in 3 of 3 choices
+other contrast    1 scans  varied U-Net minus statistical +0.025 (+0.017 to +0.034), better in 2 of 3 choices
+other contrast    3 scans  varied U-Net minus statistical +0.053 (+0.048 to +0.059), better in 3 of 3 choices
+other contrast   10 scans  varied U-Net minus statistical +0.055 (+0.050 to +0.061), better in 3 of 3 choices
+other contrast   30 scans  varied U-Net minus statistical +0.060 (+0.054 to +0.066), better in 3 of 3 choices
+other contrast  100 scans  varied U-Net minus statistical +0.061 (+0.056 to +0.067), better in 3 of 3 choices
+other contrast  290 scans  varied U-Net minus statistical +0.062 (+0.056 to +0.068), better in 3 of 3 choices
+coil shading      1 scans  varied U-Net minus statistical +0.050 (+0.041 to +0.060), better in 2 of 3 choices
+coil shading      3 scans  varied U-Net minus statistical +0.072 (+0.067 to +0.077), better in 3 of 3 choices
+coil shading     10 scans  varied U-Net minus statistical +0.070 (+0.065 to +0.076), better in 3 of 3 choices
+coil shading     30 scans  varied U-Net minus statistical +0.073 (+0.068 to +0.079), better in 3 of 3 choices
+coil shading    100 scans  varied U-Net minus statistical +0.074 (+0.069 to +0.080), better in 3 of 3 choices
+coil shading    290 scans  varied U-Net minus statistical +0.074 (+0.068 to +0.080), better in 3 of 3 choices
+noise             1 scans  varied U-Net minus statistical +0.080 (+0.069 to +0.091), better in 3 of 3 choices
+noise             3 scans  varied U-Net minus statistical +0.093 (+0.088 to +0.098), better in 3 of 3 choices
+noise            10 scans  varied U-Net minus statistical +0.084 (+0.079 to +0.090), better in 3 of 3 choices
+noise            30 scans  varied U-Net minus statistical +0.084 (+0.079 to +0.089), better in 3 of 3 choices
+noise           100 scans  varied U-Net minus statistical +0.083 (+0.077 to +0.088), better in 3 of 3 choices
+noise           290 scans  varied U-Net minus statistical +0.082 (+0.077 to +0.088), better in 3 of 3 choices
